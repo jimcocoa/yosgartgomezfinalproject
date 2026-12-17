@@ -1,0 +1,58 @@
+
+#container {width:800px;
+            background-color: rgb(205, 130, 77);
+            padding:15px;
+            margin:auto;}
+
+h1,h2,h3 {font-style:italic;
+          font-weight:400;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    }
+
+
+h1 {text-align:center;}
+ .special {color:rgb(235, 59, 0);}   
+
+.raster {background-color:rgb(53, 46, 44)} 
+.animation {background-color:#90afaf;
+                 color:rgb(0, 0, 0);}  
+                 
+                 
+
+
+h4 {font-family: 'ChunkFive', Georgia, serif;;
+   width:500px;
+   }
+
+p {font-family: 'Quicksand', Georgia, serif;;
+   width:500px;
+   }
+   
+
+.citation {font-size:10px;
+           width:300px}
+
+a:link {color:#dcc0c9;
+        }
+
+
+a:visited {color:rgb(0, 0, 0);
+           }
+
+           
+a:hover {color:rgb(98, 78, 72);
+        }
+
+@font-face {
+  font-family: 'ChunkFive';
+  src: url('fonts/ChunkFive-Regular.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Quicksand';
+  src: url('fonts/Quicksand-Regular.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
